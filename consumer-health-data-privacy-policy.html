@@ -5,8 +5,8 @@
 <meta name="robots" content="index,follow">
 <title>Consumer Health Data Privacy Policy - Lumia</title>
 <!-- ÜRETİLMİŞ DOSYA — ELLE DÜZENLEME.
-     Kaynak: docs/legal/EN/consumer-health-data-privacy-policy.md · profil: dizin=yok
-     Yeniden üret: dart run tool/hukuk_yayinla.dart --dizin=yok -->
+     Kaynak: docs/legal/EN/consumer-health-data-privacy-policy.md · profil: dizin=var
+     Yeniden üret: dart run tool/hukuk_yayinla.dart --dizin=var -->
 <style>
   :root { color-scheme: light dark;
     --kagit:#FBFBF3; --murekkep:#1b2a16; --soluk:#55604f; --cizgi:#e2e6da; }
@@ -37,7 +37,7 @@
   th { background:rgba(127,127,127,.09); }
 </style>
 <h1>Consumer Health Data Privacy Policy - Lumia</h1>
-<p><strong>Effective date:</strong> 18 November 2026</p>
+<p><strong>Effective date:</strong> 2 December 2026</p>
 <p>This policy applies to you if you live in the US state of Washington or Nevada, or if your consumer health data is collected in Washington. It is published under Washington's My Health My Data Act and Nevada's consumer health data law.</p>
 <p>Lumia is provided by <strong>Neural Academy Ltd. Şti.</strong>, Çukurambar mah. Zeki Ergezen cad. 2/4, Çankaya/Ankara, Türkiye. Contact: destek@lumiaapp.net.</p>
 <hr>
@@ -53,7 +53,7 @@
 <td>To provide the App's features to you: tracking, reminders and content. These records are processed <strong>only on your device</strong>. They are not sent to us and we cannot access them.</td>
 </tr>
 <tr>
-<td><strong>Your account:</strong> email address, password hash, account creation and last sign-in times, optional nickname, a copy of your language preference</td>
+<td><strong>Your account:</strong> email address, password hash, account creation and last sign-in times, optional nickname, a copy of your language preference. If you sign in with Apple or Google: the identifier that company creates for Lumia and your email address (Apple lets you use a private relay address). With Google, also your name and a link to your profile photo, which the App does not use.</td>
 <td>To create your account, sign you in, and send verification, password-reset and backup emails in your language. Because Lumia is a menopause app, having an account with us can itself reveal information about your health.</td>
 </tr>
 <tr>
@@ -69,6 +69,10 @@
 <td>To deliver the backup to your own email address. It passes through our server and our email provider. It is encrypted with a password only you know, we cannot read it, and we keep no copy.</td>
 </tr>
 <tr>
+<td><strong>Your doctor reviews</strong>, only if you review a doctor and give the separate consent for it: which doctor you reviewed, your answers to eight fixed questions about your experience with that doctor (there is no free-text field), the version of the consent text you accepted, and when the review was created and last updated</td>
+<td>To combine your answers with other users' answers into an aggregate result for each doctor, shown in the App's doctor directory; to stop the same account from reviewing the same doctor twice; and to limit abuse. Your individual answers are never shown.</td>
+</tr>
+<tr>
 <td><strong>Usage measurement</strong>, only if you consent: which screens and tools you open (for example symptom entry, hormone therapy or the sleep programme), your step in the setup, the area in which you created a record (for example symptom or medication, never its content), and errors. It is linked to a random identifier created on your device, not to your account.</td>
 <td>To understand how the App is used and to improve it. No feature of the App depends on it.</td>
 </tr>
@@ -78,11 +82,14 @@
 <ul>
 <li><strong>From you</strong>, when you use the App or create an account.</li>
 <li><strong>From your device</strong>, automatically: session and security logs, and, only if you consent, usage measurement.</li>
+<li><strong>From Apple or Google</strong>, if you choose to sign in with them.</li>
 </ul>
 <hr>
 <h2>3. Consumer health data we share, and with whom</h2>
 <p>We do not sell consumer health data, and we do not share it for advertising.</p>
-<p>We share consumer health data with <strong>no third party</strong> except <strong>government authorities</strong>, and only when we are legally required to respond to a lawful request; we then disclose only the data that the request lawfully covers. We have <strong>no affiliates</strong>.</p>
+<p>If you choose to sign in with Google, Google learns that you use Lumia, and Google's sign-in component in the App may send Google technical information about your device.</p>
+<p>Apart from this, Lumia shares consumer health data with <strong>NO THIRD PARTY</strong> except <strong>government authorities</strong>, and only when we are legally required to respond to a lawful request; we then disclose only the data that the request lawfully covers. We have <strong>no affiliates</strong>.</p>
+<p>In the App's doctor directory, anyone can see aggregate results for a doctor once at least three reviews have been combined, and the number of reviews a doctor has. These do not show who reviewed a doctor or who gave which answer, and we do not try to identify anyone from them.</p>
 <p>The following service providers process data <strong>on our behalf</strong>, under a contract and only for the purposes in §1:</p>
 <table>
 <thead><tr>
@@ -93,7 +100,7 @@
 <tr>
 <td><strong>Supabase</strong></td>
 <td>Database, sign-in, server functions</td>
-<td>Your account, consent record, session and security logs, and your encrypted backup while it is being sent</td>
+<td>Your account, consent record, doctor reviews, session and security logs, and your encrypted backup while it is being sent</td>
 </tr>
 <tr>
 <td><strong>Brevo</strong></td>
@@ -111,9 +118,9 @@
 <h2>4. Your rights and how to use them</h2>
 <p>You have the right to:</p>
 <ul>
-<li><strong>Know and access:</strong> confirm whether we collect, share or sell your consumer health data, get a copy of it, and get a list of every third party and affiliate we have shared it with, with a way to contact them. The records that stay on your device can be exported directly from <strong>Profile → Privacy and data → Export my data</strong>.</li>
-<li><strong>Withdraw consent:</strong> at any time, in <strong>Profile → Privacy and data → Consent preferences</strong>. Usage measurement can be turned off on its own under <strong>Usage statistics</strong> on the same screen.</li>
-<li><strong>Delete:</strong> <strong>Profile → Privacy and data → Delete account</strong> deletes your account and the records on your device. We also delete your data from our records, ask our service providers to delete it, and remove it from any backups within six months. After deletion we keep only a record that consent was given or withdrawn, linked to a random account number and not to your email address, for 5 years as proof of consent; it contains no health records.</li>
+<li><strong>Know and access:</strong> confirm whether we collect, share or sell your consumer health data, get a copy of it, and get a list of every third party and affiliate we have shared it with, with a way to contact them. The records that stay on your device can be exported directly from <strong>Profile → Privacy and data → Export my data</strong>. Your doctor reviews can be seen, updated and deleted in <strong>Profile → Privacy and data → My reviews</strong>.</li>
+<li><strong>Withdraw consent:</strong> at any time, in <strong>Profile → Privacy and data → Consent preferences</strong>. Usage measurement can be turned off on its own under <strong>Usage statistics</strong> on the same screen. Withdrawing your consent for doctor reviews deletes all of your reviews.</li>
+<li><strong>Delete:</strong> <strong>Profile → Privacy and data → Delete account</strong> deletes your account, your doctor reviews and the records on your device. We also delete your data from our records, ask our service providers to delete it, and remove it from any backups within six months. After deletion we keep only a record that consent was given or withdrawn, linked to a random account number and not to your email address, for 5 years as proof of consent; it contains no health records.</li>
 <li><strong>Review and ask for changes</strong> to the data we hold about you.</li>
 </ul>
 <p>For anything you cannot do in the App, write to <strong>destek@lumiaapp.net</strong>. If you have an account, write from its email address so that we can verify the request. Usage measurement records are linked only to a random identifier on your device, not to your account or email address; to find them we will ask you for information that lets us locate them, and if we cannot locate them we will tell you.</p>

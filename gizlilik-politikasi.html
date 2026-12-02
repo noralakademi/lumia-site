@@ -3,10 +3,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index,follow">
-<title>Gizlilik Politikası - Lumia</title>
+<title>Lumia Gizlilik Politikası</title>
 <!-- ÜRETİLMİŞ DOSYA — ELLE DÜZENLEME.
-     Kaynak: docs/legal/TR/gizlilik-politikasi.md · profil: dizin=yok
-     Yeniden üret: dart run tool/hukuk_yayinla.dart --dizin=yok -->
+     Kaynak: docs/legal/TR/gizlilik-politikasi.md · profil: dizin=var
+     Yeniden üret: dart run tool/hukuk_yayinla.dart --dizin=var -->
 <style>
   :root { color-scheme: light dark;
     --kagit:#FBFBF3; --murekkep:#1b2a16; --soluk:#55604f; --cizgi:#e2e6da; }
@@ -36,10 +36,10 @@
     text-align:left; vertical-align:top; }
   th { background:rgba(127,127,127,.09); }
 </style>
-<h1>Gizlilik Politikası - Lumia</h1>
+<h1>Lumia Gizlilik Politikası</h1>
 <p><strong>ABD'nin Washington ya da Nevada eyaletinde yaşıyorsan:</strong> ek hakların <a href="https://lumiaapp.net/consumer-health-data-privacy-policy.html">Consumer Health Data Privacy Policy</a> sayfasında anlatılıyor (İngilizce).</p>
 <h2>Birkaç cümlede özet:</h2>
-<blockquote><p>Sağlık kayıtların telefonunda kalır. Semptom, döngü, ilaçlar, uyku ve evre kayıtların sunucularımıza gönderilmez. Sunucuda yalnızca hesabın (e-posta adresin, takma adın, oturum ve güvenlik kayıtların ve dil tercihinin bir kopyası) ile rıza kaydın bulunur.</p></blockquote>
+<blockquote><p>Sağlık kayıtların telefonunda kalır. Semptom, döngü, ilaçlar, uyku ve evre kayıtların sunucularımıza gönderilmez. Sunucuda hesabın (e-posta adresin, takma adın, oturum ve güvenlik kayıtların ve dil tercihinin bir kopyası) ile rıza kaydın bulunur. Bir doktor değerlendirmesi gönderirsen o değerlendirme de, diğer kadınların yanıtlarıyla birleşip toplu gösterilebilmesi için sunucuda tutulur. Bireysel yanıtın hiçbir zaman gösterilmez.</p></blockquote>
 <hr>
 <h2>1. Biz kimiz?</h2>
 <table>
@@ -81,10 +81,14 @@
 <h3>2.2 Sunucuda tutulan veriler</h3>
 <ul>
 <li><strong>Hesabın:</strong> e-posta adresin, şifrenin kriptografik özeti, hesap oluşturma/son giriş zamanları. (Hesap açmadan, anonim de kullanabilirsin. Bu durumda yalnızca cihazına atanmış anonim bir kimlik olacaktır.)</li>
+<li><strong>Giriş yöntemi</strong> (yalnız bu yolla giriş yaparsan): Apple ya da Google ile giriş yaparsan o şirketin Lumia için ürettiği kimlik numarası ve e-posta adresin, Google'da ayrıca adın ve profil fotoğrafının bağlantısı. Apple'da gerçek adresin yerine Apple'ın ürettiği gizli bir adresi seçebilirsin.</li>
 <li><strong>Rıza kaydın:</strong> hangi rızayı, hangi metin sürümüyle, ne zaman verdiğin ve geri aldıysan geri alma kaydın. Bu kayıt, rızayı aldığımızı ve geri aldığını ispat edebilmek için tutulur.</li>
 <li><strong>Takma adın</strong> (isteğe bağlı).</li>
 <li><strong>Dil tercihinin bir kopyası</strong> (<code>tr</code> ya da <code>en</code>). Seçimin cihazında tutulur ve uygulama onu cihazdan okur. Sunucudaki kopya yalnızca doğrulama ve şifre sıfırlama e-postalarını seçtiğin dilde gönderebilmemiz içindir.</li>
 <li><strong>Altyapı kayıtları:</strong> oturum ve güvenlik kayıtları.</li>
+</ul>
+<ul>
+<li><strong>Doktor değerlendirmelerin</strong> (bir doktoru değerlendirirsen): hangi doktor ve sekiz sabit soruya verdiğin yanıtlar. Değerlendirmeni yalnızca sen görürsün. Dizinde yalnızca toplu sonuç görünür. Dizinde olmayan bir doktoru eklersen doktorun bilgileri dizinin kaydına girer ve hesabınla ilişkilendirilmez.</li>
 </ul>
 <h3>2.3 İŞLEMEDİĞİMİZ veriler</h3>
 <ul>
@@ -93,7 +97,7 @@
 <li><strong>Konum verisi yok.</strong></li>
 <li><strong>Rehber, fotoğraf, mikrofon veya kamera erişimi yok.</strong></li>
 <li><strong>Veri simsarlarına satış yok.</strong> Hiçbir veriyi satmıyor, kiralamıyor veya reklam amacıyla paylaşmıyoruz.</li>
-<li><strong>İsim ve profil fotoğrafı istemiyoruz.</strong></li>
+<li><strong>İsim ve profil fotoğrafı istemiyoruz.</strong> Google ile giriş yaparsan Google'ın gönderdiği adın ve profil fotoğrafının bağlantısı hesap kaydında durur, uygulamada kullanılmaz.</li>
 </ul>
 <hr>
 <h2>3. Verileri hangi amaçla işliyoruz?</h2>
@@ -104,7 +108,7 @@
 </tr></thead><tbody>
 <tr>
 <td>Hesabını oluşturmak ve girişini sağlamak</td>
-<td>E-posta, şifre özeti</td>
+<td>E-posta, şifre özeti ya da Apple veya Google kimlik numarası</td>
 </tr>
 <tr>
 <td>Sağlık verisi işlememize izin verdiğini ispat edebilmek</td>
@@ -128,7 +132,11 @@
 </tr>
 <tr>
 <td>Uygulamayı geliştirmek (kullanım ölçümü)</td>
-<td>4.1'deki ölçüm verileri; yalnızca onay verirsen</td>
+<td>4.1'deki ölçüm verileri, yalnızca onay verirsen</td>
+</tr>
+<tr>
+<td>Doktor dizini: değerlendirmeni diğer kadınların yanıtlarıyla birleştirip toplu sonuç göstermek</td>
+<td>Doktor değerlendirmelerin, yalnızca ayrıca onay verirsen</td>
 </tr>
 </tbody></table>
 <p>Profilleme, otomatik karar verme, davranışsal reklam <em>yapmıyoruz</em>.</p>
@@ -153,7 +161,7 @@
 <tr>
 <td><strong>PostHog, Inc.</strong> (kullanım ölçümü)</td>
 <td>Depolama: Frankfurt, Almanya (AB) · İşleme: ABD dahil Avrupa dışı ülkeler</td>
-<td>Yalnızca 4.1'deki ölçüm verileri; yalnızca onay verdiysen</td>
+<td>Yalnızca 4.1'deki ölçüm verileri, yalnızca onay verdiysen</td>
 </tr>
 <tr>
 <td>Yetkili kamu kurumları</td>
@@ -163,17 +171,18 @@
 </tbody></table>
 <p>Bunların dışında <strong>hiçbir üçüncü tarafa aktarım yapmıyoruz.</strong></p>
 <p><strong>Apple bu tabloda yer bulunmuyor, çünkü o bizim yaptığımız bir aktarım değil:</strong> telefonunun iCloud yedeği açıksa, işletim sistemi 2.1'deki yerel veritabanı dosyasını Apple'a yedekler. Bu tamamen senin cihaz ayarına bağlıdır (bkz. 2.1'deki not).</p>
+<p>Google ile giriş yaparsan girişi Google'ın uygulamanın içinde çalışan giriş bileşeni yapar.</p>
 <p><strong>Dürüstlük notu:</strong> bu sağlayıcılarla veri işleme sözleşmeleri (DPA), sağlayıcıların hizmet şartlarının eki olarak düzenlenmiştir ve bu şartların kabulüyle <strong>yürürlüktedir</strong>.</p>
 <hr>
 <h2>4.1 Kullanım ölçümü</h2>
 <p>Uygulamayı geliştirebilmek için, uygulamayı nasıl kullandığını ölçüyoruz: hangi ekranı ve aracı açtığın, kurulum adımlarının neresinde olduğun, bir kaydı hangi alanda oluşturduğun ve uygulamanın nerede hata verdiği.</p>
-<p><strong>Semptom, döngü ve ilaç kayıtların bu ölçüme katılmaz</strong>; uyku günlüğün, notların ve menopoz evren de katılmaz. Bir kaydın içeriği hiçbir koşulda gönderilmez. Hangi makaleyi okuduğun da gönderilmez.</p>
+<p><strong>Semptom, döngü ve ilaç kayıtların bu ölçüme katılmaz</strong>. Uyku günlüğün, notların ve menopoz evren de katılmaz. Bir kaydın içeriği hiçbir koşulda gönderilmez. Hangi makaleyi okuduğun da gönderilmez.</p>
 <p>Ölçüm cihazında üretilen rastgele bir kimlikle yapılır ve hesabınla birleştirilmez. Zorunlu değildir: yalnızca onay verirsen çalışır, uygulamanın hiçbir özelliği buna bağlı değildir ve istediğin an <strong>Profil → Gizlilik ve veri → Rıza tercihleri → Kullanım istatistikleri</strong>'nden kapatabilirsin.</p>
-<p>Ölçümü bizim adımıza <strong>PostHog, Inc.</strong> (ABD) yapar; veri Frankfurt'ta depolanır ama ABD dahil Avrupa dışı ülkelerden işlenir ve sağlayıcıda sınırlı bir süre saklanır. Bunun dayanağı açık rızandır. Ayrıntısı Aydınlatma Metni 5.1'dedir.</p>
+<p>Ölçümü bizim adımıza <strong>PostHog, Inc.</strong> (ABD) yapar. Veri Frankfurt'ta depolanır ama ABD dahil Avrupa dışı ülkelerden işlenir ve sağlayıcıda sınırlı bir süre saklanır. Bunun dayanağı açık rızandır. Ayrıntısı Aydınlatma Metni 5.1'dedir.</p>
 <hr>
 <h2>5. Verilerin nerede işleniyor?</h2>
 <p>2.2 maddesinde belirtilen veriler için kullandığımız sunucular bugün Frankfurt'tadır (Almanya).</p>
-<p>Sağlık kayıtların (2.1 bölümü) telefonunda tutulur; sunucularımıza gönderilmez.</p>
+<p>Sağlık kayıtların (2.1 bölümü) telefonunda tutulur, sunucularımıza gönderilmez.</p>
 <p><em>"Lumia'da kayıtlı bir e-posta adresi"</em> bilgisinin kendisi bağlamda bir sağlık çıkarımı sayılabilir. Aktarılan küme bu yüzden bilinçli olarak asgaride tutulur. Bu sınırlı aktarımın hukuki dayanağı <strong>açık rızandır</strong> (rıza ekranında ayrı bir madde olarak sorulur). Ayrıntısı Aydınlatma Metni 7'dedir.</p>
 <hr>
 <h2>6. Yedekleme ve verilerini dışa aktarma</h2>
@@ -210,7 +219,11 @@
 </tr>
 <tr>
 <td>Kullanım ölçümü kayıtları</td>
-<td>Sağlayıcıda sınırlı bir süre saklanır ve ardından silinir; süreyi sağlayıcının saklama politikası belirler (4.1)</td>
+<td>Sağlayıcıda sınırlı bir süre saklanır ve ardından silinir. Süreyi sağlayıcının saklama politikası belirler (4.1)</td>
+</tr>
+<tr>
+<td>Doktor değerlendirmelerin</td>
+<td>Sen silene, dizin rızanı geri alana veya hesabını silene kadar tutulur. Son güncellemesinden 48 ay sonra toplu sonuca katılmaz.</td>
 </tr>
 </tbody></table>
 <hr>
@@ -237,6 +250,10 @@
 <td>Profil → Gizlilik ve veri → Hesabı sil</td>
 </tr>
 <tr>
+<td>Doktor değerlendirmelerimi görmek, güncellemek veya silmek</td>
+<td>Profil → Gizlilik ve veri → Değerlendirmelerim</td>
+</tr>
+<tr>
 <td>Dilimi değiştirmek</td>
 <td>Profil → Kişiselleştirme → Dil</td>
 </tr>
@@ -255,7 +272,7 @@
 <hr>
 <h2>10. Çocuklar</h2>
 <p>Lumia <strong>18 yaşından küçükler için tasarlanmamıştır</strong> ve bilerek çocuklardan veri toplamayız. Bir çocuğa ait veriyi işlediğimizi fark edersek <strong>sunucudaki hesabı ve kayıtları sileriz</strong> (cihazdaki kayıtlara uzaktan erişimimiz yoktur).</p>
-<p>Uygulamayı kullanarak ve hesap oluştururken 18 yaşını doldurduğunu beyan edersin (Kullanım Koşulları 1). Mağaza yaş derecelendirmemiz de bunu yansıtır.</p>
+<p>Uygulamayı kullanarak 18 yaşını doldurduğunu beyan edersin (Kullanım Koşulları 1). Mağaza yaş derecelendirmemiz de bunu yansıtır.</p>
 <hr>
 <h2>11. Bu politika değişirse</h2>
 <p>Metni güncellediğimizde yürürlük tarihini değiştirir ve önemli değişiklikleri <em>uygulama içinden</em> bildiririz. Sağlık verisi işlemenin kapsamını genişleten bir değişiklikte <em>yeniden açık rıza</em> isteriz.</p>

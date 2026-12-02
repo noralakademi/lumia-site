@@ -5,8 +5,8 @@
 <meta name="robots" content="index,follow">
 <title>Privacy Notice (KVKK) - Lumia</title>
 <!-- ÜRETİLMİŞ DOSYA — ELLE DÜZENLEME.
-     Kaynak: docs/legal/EN/kvkk-privacy-notice.md · profil: dizin=yok
-     Yeniden üret: dart run tool/hukuk_yayinla.dart --dizin=yok -->
+     Kaynak: docs/legal/EN/kvkk-privacy-notice.md · profil: dizin=var
+     Yeniden üret: dart run tool/hukuk_yayinla.dart --dizin=var -->
 <style>
   :root { color-scheme: light dark;
     --kagit:#FBFBF3; --murekkep:#1b2a16; --soluk:#55604f; --cizgi:#e2e6da; }
@@ -61,7 +61,7 @@
 <h2>2. What data do we process?</h2>
 <p>The App can be used without creating an account (anonymously). Even in anonymous use, an anonymous user ID is assigned to your device.</p>
 <h3>2.0 First, the most important thing: where your data lives</h3>
-<blockquote><p>Your health records are not kept on our servers; they stay only on your device. The only things on the server are your account (your email address, your nickname, your session and security logs, and a copy of your language preference) and your consent record.</p></blockquote>
+<blockquote><p>Your symptom, cycle, medication and sleep records are not kept on the server. Your doctor reviews are kept on the server so that they can be shared, in aggregate, with other women; your individual answer is never shown.</p></blockquote>
 <table>
 <thead><tr>
 <th></th>
@@ -76,10 +76,24 @@
 <tr>
 <td><strong>Your account</strong></td>
 <td>On the server (cloud)</td>
-<td>Your email address (if any), your user ID, the hash of your password, your session information, and a record of the consents you have given</td>
+<td>Your email address (if any), your user ID, the hash of your password (if any), the identifier Apple or Google creates for Lumia if you sign in with them, your session information, and a record of the consents you have given</td>
+</tr>
+<tr>
+<td><strong>Your doctor reviews</strong></td>
+<td>On the server</td>
+<td>If you review a doctor: which doctor and your answers to the eight items (see §2.2)</td>
 </tr>
 </tbody></table>
 <p><strong>What this means in practice:</strong> when you log a symptom, mark a dose time, or fill in your sleep diary, that data does not reach us. There is no copy of it on our server. That is why the tracking side of the App works without an internet connection as well.</p>
+<p><strong>The doctor review directory:</strong> it lets women share their experience and help one another through those experiences. A doctor's results are computed by combining the answers of at least three women, and that anonymous average is only possible with review data held on the server. Alongside that:</p>
+<ul>
+<li>Your individual answer is never shown, anywhere, to anyone. The directory shows only the aggregate result.</li>
+<li>Only you see your own answer, and you can update or delete it whenever you want.</li>
+<li>A doctor's result is not shown until <strong>at least three records</strong> have accumulated, and aggregate results are refreshed weekly rather than instantly. For a doctor with fewer than three reviews, only the number of reviews is shown, not the answers.</li>
+<li>An account is required in order to review. Browsing the directory does not require an account.</li>
+<li>Your menopause stage, your symptoms and your medications are NOT part of a review record. The directory does not move your on-device health records onto the server.</li>
+<li>We ask for your separate explicit consent for your review, and if you withdraw it all of the reviews you made are deleted (§11).</li>
+</ul>
 <p><strong>Why we keep the consent record on the server:</strong> we have to be able to demonstrate that you gave your explicit consent to the processing of health data, and that you withdrew it if you do (Article 6/2 of KVKK). That record consists of which consent, which version, and when. It contains none of your health entries.</p>
 <p>If you lose or replace your phone, or delete the App, your health records are lost with it. Because your data is held locally, we have no copy. We recommend taking a backup at regular intervals (§6).</p>
 <h3>2.1 Special category data; health data</h3>
@@ -150,6 +164,11 @@
 <td>Only if you upgrade to a permanent account</td>
 </tr>
 <tr>
+<td>Sign-in method</td>
+<td>If you sign in with Apple or Google, the identifier that company creates for Lumia and your email address, and with Google also your name and a link to your profile photo. With Apple, instead of your real address, you can choose a private address that Apple creates.</td>
+<td>Only if you sign in this way.</td>
+</tr>
+<tr>
 <td>Password hash</td>
 <td>·</td>
 <td>We do not see your password itself; the authentication infrastructure manages it</td>
@@ -174,8 +193,14 @@
 <td>Which consent, which version, whether granted, and when</td>
 <td>Evidence for legal purposes: we keep this on the server so that we can demonstrate that you gave or withdrew consent (Article 6/2 of KVKK)</td>
 </tr>
+<tr>
+<td>Your doctor reviews</td>
+<td>The doctor you reviewed, your answers to the eight items, the version of the consent text you accepted, and when the record was created and last updated. One record per doctor. There is no free-text or comment field</td>
+<td>Only you can read it (§9). The directory shows only the aggregate result</td>
+</tr>
 </tbody></table>
-<p>The App does not ask for or hold your full name, date of birth, national ID number, phone number, location or profile photo.</p>
+<p><strong>The directory's own records; these are not your data:</strong> the directory also holds the doctor catalogue (title, name and surname, specialty, province/district, institutional details, and the source plus the verification date of every item), the aggregate review results (the number of reviews per doctor, counts per item, a verbal label and the month of the latest review; these records do not contain who gave which answer), and the province/district list. Catalogue data is compiled from publicly available sources (institution websites and doctor directory websites; for doctors in the United States, US federal health care provider records) and is the doctors' personal data. If the doctor you want to review is not in the directory, you can add them yourself. We record the name, title, province/district and workplace of the doctor you add. This record is not linked to your account, and the doctor is not published in the directory until verified against a publicly available source. The notice and objection channel addressed to doctors is in §13.</p>
+<p>The App does not ask for your full name, date of birth, phone number, location or profile photo. If you sign in with Google, the name and the link to your profile photo that Google sends stay in your account record; the App does not use them.</p>
 <h3>2.3 Data that stays on your device and never reaches us</h3>
 <p>This is the App's largest data set:</p>
 <ul>
@@ -234,10 +259,11 @@
 <li><strong>Delivering your backup to you:</strong> creating your encrypted backup file when you ask for it and sending it to your verified email address (§6).</li>
 <li><strong>Meeting legal obligations:</strong> retaining consent records and responding to requests from competent authorities.</li>
 <li><strong>Improving the App:</strong> measuring which screens are used, where in the setup flow you get stuck, and where the App hits errors. This measurement runs only if you separately consent to it (§5.1).</li>
+<li><strong>Building the doctor directory:</strong> combining your review with the answers of other women who reviewed the same doctor to compute an aggregate result; preventing you from reviewing the same doctor twice; and limiting abuse. Letting you add a doctor who is not yet in the directory.</li>
 </ol>
-<p><strong>What we do not do:</strong> We do not use your data for advertising or marketing, we do not sell it to third parties, and we do not build profiles to share with ad networks. The App contains no ad network. It does contain a tool that measures how you use the App and where it runs into errors; it runs only with your explicit consent (§5.1). The App does not diagnose and does not recommend doses or prescriptions. The emails we send <strong>load no remote images</strong>; meaning we do not track whether you opened them.</p>
+<p><strong>What we do not do:</strong> We do not use your data for advertising or marketing, we do not sell it to third parties, and we do not build profiles to share with ad networks. The App contains no ad network. It does contain a tool that measures how you use the App and where it runs into errors; it runs only with your explicit consent (§5.1). The App does not diagnose and does not recommend doses or prescriptions. The emails we send <strong>load no remote images</strong>; meaning we do not track whether you opened them. <strong>In the directory</strong> there are no adverts, paid listings, sponsored or "featured" doctor records. Review data is never sold or transferred to any doctor, institution or third party. We do not record your directory searches and filters.</p>
 <h2>4. Lawful bases</h2>
-<p><strong>How we collect it:</strong> your personal data is collected electronically, by wholly or partly automated means, through the App and the server infrastructure attached to it. The lawful basis for each data type is below:</p>
+<p><strong>How we collect it:</strong> your personal data is collected electronically, by wholly or partly automated means, through the App and the server infrastructure attached to it. If you sign in with Apple or Google, your email address and your sign-in identifier (with Google, also your name and a link to your profile photo) come to us from that company's sign-in service, with your approval. The lawful basis for each data type is below:</p>
 <table>
 <thead><tr>
 <th>Data type</th>
@@ -249,6 +275,10 @@
 </tr>
 <tr>
 <td>Email address</td>
+<td>Establishment/performance of a contract (Art. 5/2-c)</td>
+</tr>
+<tr>
+<td>Sign-in method (§2.2)</td>
 <td>Establishment/performance of a contract (Art. 5/2-c)</td>
 </tr>
 <tr>
@@ -275,6 +305,14 @@
 <td>Usage and error records (§5.1)</td>
 <td>Explicit consent (KVKK Art. 5/1). Explicit consent also for processing abroad (Art. 9; §7). It is not mandatory; you may withdraw your consent at any time (§11)</td>
 </tr>
+<tr>
+<td>Your doctor review (§2.2)</td>
+<td>Separate explicit consent (Art. 5/1). We ask for it once, when you first submit the review form, and we record which version you accepted. This consent covers keeping the review on the server and processing it in Frankfurt, Germany (Art. 9, §7). A review cannot be submitted without this consent. If you withdraw it, all of your reviews are deleted (§11)</td>
+</tr>
+<tr>
+<td>Catalogue data about the doctors in the directory</td>
+<td>Legitimate interest (Art. 5/2-f): compiling the factual professional information of doctors practising in the menopause field so that users can find a doctor. The data is limited to the doctor's professional information already published in publicly available sources (institution websites and doctor directory websites; for doctors in the United States, US federal health care provider records) (name, title, specialty, province/district, institution). A doctor added by a user is not published in the directory until verified against a publicly available source. No data relating to private life is processed, and the source and verification date of every published field is recorded. A doctor may ask for their record to be corrected or removed from the directory (§13)</td>
+</tr>
 </tbody></table>
 <h2>5. Who do we share your data with?</h2>
 <table>
@@ -286,7 +324,7 @@
 <tr>
 <td><strong>Supabase</strong> (infrastructure/hosting)</td>
 <td>Database, authentication, server functions</td>
-<td>Only the data in §2.2 (your account, your consent record) and the infrastructure records in §2.4. Your tracking records (symptoms, cycle, medications, sleep; §2.1) do not go here</td>
+<td>Only the data in §2.2 (your account, your consent record and, if any, your doctor reviews plus the directory's own records) and the infrastructure records in §2.4. Your tracking records (symptoms, cycle, medications, sleep; §2.1) do not go here</td>
 </tr>
 <tr>
 <td><strong>Brevo</strong> (email delivery)</td>
@@ -311,6 +349,8 @@
 </tbody></table>
 <p>Beyond these, we make no transfer to any other third party. No ad network or data broker is used. The provider we work with for usage measurement is shown in the table above (§5.1).</p>
 <p><strong>Apple is not in this table, because that is not a transfer we make:</strong> if your phone's iCloud/iTunes backup is on, the operating system backs up your health database file to Apple. That depends entirely on your own device setting and is stated plainly in §2.3.</p>
+<p>If you sign in with Google, the sign-in is done by Google's sign-in component running inside the App.</p>
+<p>An honest distinction about the directory: your review is transferred to no third party. But the aggregate result is open to everyone. What is visible is a figure of the form <em>"two of three women answered positively on this item"</em>, not who answered what, and that figure is not shown at all until at least three answers have accumulated. For a doctor with fewer than three reviews, only the number of reviews is shown (§2.0).</p>
 <p><strong>Honesty note:</strong> the data processing agreements (DPAs) with the providers above are annexes to their terms of service and are <strong>in force</strong> upon acceptance of those terms; there is no separate wet signature.</p>
 <h2>5.1 Usage measurement</h2>
 <p>To be able to improve the App, we measure how you use it: which screens are useful to you, which are never opened, where in the setup steps you get stuck, and where the App runs into errors. This measurement is not required; it runs only if you separately consent to the relevant item on the consent screen. If you do not consent, you keep using the whole App exactly as before and no feature is turned off.</p>
@@ -319,6 +359,7 @@
 <li>which screen or tool you opened and which tab you switched to;</li>
 <li>which area a record was created in — for example whether it was a symptom record or a sleep record; <strong>not the record itself</strong>;</li>
 <li>which step of the setup flow you are on (the step number);</li>
+<li>the method you used to create your account or sign in (email, Apple or Google);</li>
 <li>that you opened, completed or abandoned a piece of content or a tool;</li>
 <li>the moment the App hit an error: the type of the error and the surface it happened on;</li>
 <li>your app language, the platform you use and the app version;</li>
@@ -380,12 +421,14 @@
 <li>The email provider's own delivery logs are not within our control.</li>
 <li>The file stays in your mailbox. Even if you delete your account, we cannot delete that copy; it is yours now.</li>
 </ul>
+<p><strong>Your doctor reviews are not included in the backup file.</strong> A backup is a copy of the records on your device, whereas your reviews are held on the server.</p>
 <h2>7. Cross-border transfer</h2>
 <ul>
-<li>The data processed abroad is your account data (§2.2) and the infrastructure records (§2.4). They are processed in the Frankfurt (Germany) region; the server function that runs when you email yourself a backup is pinned to the same region, and our email provider is in Belgium (§6); both within the European Union. Usage measurement data is also processed abroad; its basis is the <strong>separate item about usage measurement</strong> on the consent screen, and that item is not mandatory (§5.1). The cross-border consent you give for your account data and the consent you give for measurement are obtained <strong>separately</strong> and recorded separately.</li>
+<li>The data processed abroad is your account data (§2.2), your doctor reviews and the infrastructure records (§2.4). They are processed in the Frankfurt (Germany) region; the server function that runs when you email yourself a backup is pinned to the same region, and our email provider is in Belgium (§6); both within the European Union. Usage measurement data is also processed abroad; its basis is the <strong>separate item about usage measurement</strong> on the consent screen, and that item is not mandatory (§5.1). The cross-border consent you give for your account data and the consent you give for measurement are obtained <strong>separately</strong> and recorded separately.</li>
 <li>The legal basis is your explicit consent (Article 9 of KVKK). We ask for your consent to the processing of your account data abroad as a separate item on the consent screen, and we keep a record of it. Because our server is abroad, the practical way to withdraw this consent is to delete your account (§8); we are not hiding that.</li>
 <li>Disclosure about possible risks: there is no adequacy decision announced by the Board for the countries the transfer is directed to; for as long as your data is processed abroad, exercising your rights may take longer than it would in Türkiye, and the Turkish authorities' ability to supervise processing abroad is more limited. On the other hand, Germany and Belgium, where our servers are located, are subject to EU data protection law (GDPR).</li>
 <li>Given the nature of this App, the mere fact that <em>"an email address is registered with Lumia"</em> may itself amount to a statement about health; that is why the transferred set is deliberately kept minimal (your account data and your consent record), and your health diary is never moved abroad under any circumstances.</li>
+<li>Your doctor review is processed in Frankfurt too (§2.2). That is why the consent on the review form also covers processing abroad (Article 9) (§4).</li>
 </ul>
 <h2>8. How long do we keep your data?</h2>
 <ul>
@@ -395,6 +438,7 @@
 <li>When you delete your account, two things happen together: 1. Your account on the server and all records linked to it are deleted (the one exception is the consent record, two bullets below); 2. The health database on your device is destroyed as well. If the deletion is interrupted (for example if you close the App), the remaining part is completed the next time the App opens. The operation cannot be undone.</li>
 <li>Your consent records are kept for 5 more years after your account is deleted, and are erased at the end of that period. The basis is Art. 5/2-e: we must be able to prove, even against a claim made after the account is closed, that consent was given and withdrawn. The record holds none of your health data; once the account is deleted it no longer contains your email address; only the random user ID (UUID) and the consent metadata remain.</li>
 <li>Usage measurement records are kept by the measurement provider for a limited period and then deleted; the period is set by the provider's retention policy. Once you withdraw your consent, no new records are sent (§5.1).</li>
+<li>Your doctor reviews stay on the server until you delete them, until you withdraw your consent, or until you delete your account. In all three cases they are deleted, and the aggregate result is recomputed in the next weekly calculation. Because the aggregate is refreshed weekly, there may be a delay of up to one week between a deletion and the figure in the directory being updated. A review also drops out of the aggregate 48 months after it was last updated, and no longer counts towards the aggregate result in the directory.</li>
 </ul>
 <h2>9. How is your data protected?</h2>
 <p><strong>For the data on your device:</strong></p>
@@ -407,6 +451,7 @@
 <p><strong>For the data on the server:</strong></p>
 <ul>
 <li>Each user can access only their own data. This is enforced at the database level with Row Level Security; so even a bug in the application code cannot expose another user's data.</li>
+<li>For doctor reviews, a review row is read and updated only by the account that wrote it. The directory reads only the aggregate result table. A review cannot be submitted from an anonymous session.</li>
 <li>Data is encrypted in transit and at rest.</li>
 <li>Our staff do not view users' records in routine operations.</li>
 </ul>
@@ -430,6 +475,7 @@
 <li>View and withdraw your explicit consent to health data processing from the <strong>Consent preferences</strong> screen (<strong>Profile → Privacy and data → Consent preferences</strong>): you can see what you consented to, with which version of the text and when, and withdraw it; you do not need to send a written request. <strong>§11</strong> describes what happens when you do,</li>
 <li>Create and download an encrypted copy of your records from the Backup screen (§6),</li>
 <li>Delete account to permanently delete both your account on the server and your records on the device (§8),</li>
+<li>View, update and individually delete your doctor reviews from the <strong>"My reviews"</strong> list; meaning that for this data the Article 11 rights of access, rectification and erasure are satisfied <strong>from inside the App</strong> (you do not need to write an application),</li>
 <li>Sign out; this does not delete the records on your device; it only ends your session.</li>
 </ul>
 <p><strong>Withdrawing your consent now happens inside the App.</strong> Earlier versions announced this screen as <em>"upcoming"</em>; <strong>it has now shipped</strong> and the first item in the list above tells you where to find it. The <strong>application address above has not closed</strong>; it stays open for your other Article 11 rights and for any problem you run into.</p>
@@ -448,9 +494,13 @@
 </ul>
 <p><strong>The usage measurement consent is separate:</strong> if you withdraw <strong>your usage measurement consent</strong>, the measurement stops immediately, pending records are not sent, and the measurement identifier on your device is deleted. Your account, your health records and your other consents are not affected. If you withdraw <strong>your consent to health data processing</strong>, usage measurement is switched off along with it (§5.1).</p>
 <p>Withdrawal does not affect processing that was lawful before the date of withdrawal. You can change your mind again. After withdrawing, the App takes you back to the consent screen; if you want, you can consent again from there and start over. But the deleted records will not come back.</p>
+<p>If you withdraw your directory consent: all of your doctor reviews on the server are deleted, and the aggregate results they affected are recomputed in the next weekly calculation. If an item for a doctor thereby falls below the threshold (three answers), that item is no longer shown. The path for submitting reviews also closes, but you can still browse the directory. The directory consent and the tracking (health data) consent are separate consents. Withdrawing one does not automatically withdraw the other.</p>
 <p>Backup files you took earlier remain in your hands; deleting them is up to you.</p>
 <h2>12. Changes</h2>
 <p>When we update this notice we will change the effective date and announce significant changes from within the App. If a change broadens the scope of health data processing, we will ask for fresh explicit consent.</p>
+<h2>13. Doctor information in the directory</h2>
+<p>The doctor information in the directory (name, title, institution, province/district) is compiled from information the doctors have made publicly available. For doctors in Türkiye the sources are institution websites and doctor directory websites; for doctors in the United States, US federal health care provider records. A doctor added by a user from the App is not published in the directory until verified against a publicly available source.</p>
+<p>If, as a doctor, you want your record corrected or removed from the directory, it is enough to write to destek@lumiaapp.net. Your record is taken out of publication upon your request. The rights in Article 11 of KVKK (§10) apply to the doctors in the directory as well.</p>
 <hr>
 <p><em>This document is issued under the disclosure obligation in Article 10 of KVKK and should be read together with the Privacy Policy (<code>privacy-policy.md</code>).</em></p>
 

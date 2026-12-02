@@ -5,8 +5,8 @@
 <meta name="robots" content="index,follow">
 <title>Privacy Policy - Lumia</title>
 <!-- ÜRETİLMİŞ DOSYA — ELLE DÜZENLEME.
-     Kaynak: docs/legal/EN/privacy-policy.md · profil: dizin=yok
-     Yeniden üret: dart run tool/hukuk_yayinla.dart --dizin=yok -->
+     Kaynak: docs/legal/EN/privacy-policy.md · profil: dizin=var
+     Yeniden üret: dart run tool/hukuk_yayinla.dart --dizin=var -->
 <style>
   :root { color-scheme: light dark;
     --kagit:#FBFBF3; --murekkep:#1b2a16; --soluk:#55604f; --cizgi:#e2e6da; }
@@ -39,7 +39,7 @@
 <h1>Privacy Policy - Lumia</h1>
 <p><strong>If you live in Washington or Nevada (US):</strong> your additional rights are described in our <a href="https://lumiaapp.net/consumer-health-data-privacy-policy.html">Consumer Health Data Privacy Policy</a>.</p>
 <h2>A summary in a few sentences</h2>
-<blockquote><p>Your health records stay on your phone. Your symptom, cycle, medication, sleep and stage records are not sent to our servers. The server holds only your account (your email address, your nickname, your session and security logs, and a copy of your language preference) and your consent record.</p></blockquote>
+<blockquote><p>Your health records stay on your phone. Your symptom, cycle, medication, sleep and stage records are not sent to our servers. The server holds your account (your email address, your nickname, your session and security logs, and a copy of your language preference) and your consent record. If you submit a doctor review, that review is also stored on the server so it can be combined with other women's answers and shown as an aggregate. Your individual answer is never displayed.</p></blockquote>
 <hr>
 <h2>1. Who we are</h2>
 <table>
@@ -81,10 +81,14 @@
 <h3>2.2 Data held on the server</h3>
 <ul>
 <li><strong>Your account:</strong> email address, a cryptographic hash of your password, account creation and last sign-in timestamps. (You can also use the app anonymously, without an account; in that case there is only an anonymous identifier assigned to your device.)</li>
+<li><strong>Sign-in method</strong> (only if you sign in this way): if you sign in with Apple or Google, the identifier that company creates for Lumia and your email address, and with Google also your name and a link to your profile photo. With Apple, instead of your real address, you can choose a private address that Apple creates.</li>
 <li><strong>Your consent record:</strong> which consent you gave, against which version of the text, when; and, if you withdrew it, the withdrawal record. We keep this so we can prove that consent was given and withdrawn.</li>
 <li>Your nickname (optional).</li>
 <li>A copy of your language preference (<code>tr</code> or <code>en</code>). Your choice is kept on your device and the app reads it from there; the copy on the server exists only so that we can send the verification and password-reset emails in your language.</li>
 <li><strong>Infrastructure logs:</strong> session and security records.</li>
+</ul>
+<ul>
+<li><strong>Your doctor reviews</strong> (if you review a doctor): which doctor, and your answers to eight fixed questions. Only you see your review; the directory shows only the aggregate result. If you add a doctor who is not in the directory, the doctor's details become part of the directory's records and are not linked to your account.</li>
 </ul>
 <h3>2.3 Data we do NOT process</h3>
 <ul>
@@ -93,7 +97,7 @@
 <li>No location data.</li>
 <li>No access to contacts, photos, microphone or camera.</li>
 <li>No sale to data brokers; we do not sell, rent or share any data for advertising.</li>
-<li>We do not ask for your name or a profile photo.</li>
+<li>We do not ask for your name or a profile photo. If you sign in with Google, the name and the link to your profile photo that Google sends stay in your account record; the App does not use them.</li>
 </ul>
 <hr>
 <h2>3. Why do we process it?</h2>
@@ -104,7 +108,7 @@
 </tr></thead><tbody>
 <tr>
 <td>Creating your account and signing you in</td>
-<td>Email, password hash</td>
+<td>Email, password hash, or Apple or Google identifier</td>
 </tr>
 <tr>
 <td>Being able to prove you allowed us to process health data</td>
@@ -129,6 +133,10 @@
 <tr>
 <td>Improving the App (usage measurement)</td>
 <td>The measurement data in §4.1; only if you consent</td>
+</tr>
+<tr>
+<td>Doctor directory: combining your review with other women's answers to show an aggregate result</td>
+<td>Your doctor reviews; only if you give the separate consent</td>
 </tr>
 </tbody></table>
 <p><strong>What we do not do:</strong> no profiling, no automated decision-making, no behavioural advertising.</p>
@@ -163,6 +171,7 @@
 </tbody></table>
 <p>We transfer data to no other third party.</p>
 <p><strong>Apple is not in this table, because that is not a transfer we make:</strong> if your phone's iCloud backup is on, the operating system backs up the local database file in §2.1 to Apple. That depends entirely on your own device setting (see the note in §2.1).</p>
+<p>If you sign in with Google, the sign-in is done by Google's sign-in component running inside the App.</p>
 <p><strong>A note on honesty:</strong> the data processing agreements (DPAs) with these providers are annexes to their terms of service and are <strong>in force</strong> upon acceptance of those terms; there is no separate wet signature.</p>
 <hr>
 <h2>4.1 Usage measurement</h2>
@@ -212,6 +221,10 @@
 <td>Usage measurement records</td>
 <td>Kept by the provider for a limited period and then deleted; the period is set by the provider's retention policy (§4.1)</td>
 </tr>
+<tr>
+<td>Your doctor reviews</td>
+<td>Until you delete them, withdraw your directory consent, or delete your account. A review stops counting towards the aggregate 48 months after it was last updated</td>
+</tr>
 </tbody></table>
 <hr>
 <h2>8. Where your controls are in the app</h2>
@@ -237,6 +250,10 @@
 <td><strong>Profile → Privacy and data → Delete account</strong></td>
 </tr>
 <tr>
+<td>See, update or delete my doctor reviews</td>
+<td><strong>Profile → Privacy and data → My reviews</strong></td>
+</tr>
+<tr>
 <td>Change my language</td>
 <td><strong>Profile → Personalization → Language</strong></td>
 </tr>
@@ -255,7 +272,7 @@
 <hr>
 <h2>10. Children</h2>
 <p>Lumia is not designed for anyone under 18, and we do not knowingly collect data from children. If we learn that we have processed a child's data, we delete the account and records on the server (we have no remote access to the records on the device).</p>
-<p>By using the App and when you create an account, <strong>you confirm that you are at least 18</strong> (Terms of Use §1); our store age rating reflects this. We do not ask for an identity document or a date of birth; doing so would mean collecting <em>more</em> personal data about you in order to verify your age.</p>
+<p>By using the App, <strong>you confirm that you are at least 18</strong> (Terms of Use §1); our store age rating reflects this. We do not ask for an identity document or a date of birth; doing so would mean collecting <em>more</em> personal data about you in order to verify your age.</p>
 <hr>
 <h2>11. If this policy changes</h2>
 <p>When we update this text we change the effective date and announce significant changes inside the app. If a change broadens the scope of health-data processing, we ask for fresh explicit consent.</p>
