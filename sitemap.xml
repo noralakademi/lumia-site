@@ -244,4 +244,12 @@
     <loc>https://lumiaapp.net/kvkk-privacy-notice.html</loc>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://lumiaapp.net/hesap-silme/</loc>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://lumiaapp.net/en/account-deletion/</loc>
+    <priority>0.3</priority>
+  </url>
 </urlset>

@@ -212,7 +212,7 @@
 <li>Hatırlatıcı bildirimleri cihazın kendi yerel bildirim sistemiyle planlanır. Bildirim içerikleri sunucuya gönderilmez. Bildirim metinleri bilinçli olarak geneldir, kilit ekranında ilaç adın görünmez.</li>
 <li>Kayıtlar çıkış yaptığında değil, hesabını sildiğinde silinir (8. bölüm).</li>
 </ul>
-<p>Önemli istisna: telefonunun iCloud/iTunes yedeği açıksa, sağlık kayıtlarının tutulduğu veritabanı dosyası o yedeğin içine girer ve Apple'ın sunucularına gider. Bu, bizim başlattığımız bir aktarım değildir, cihazının işletim sistemi ayarına bağlıdır. Yine de <em>"verin cihazından çıkmaz"</em> cümlesinin <strong>senin başlatmadığın tek istisnası</strong> budur (diğer yol, kendi yedeğini almandır).</p>
+<p>Önemli istisna: telefonunun iCloud/iTunes yedeği ya da Android'de Google yedeği açıksa, sağlık kayıtlarının tutulduğu veritabanı dosyası o yedeğin içine girer ve Apple'ın ya da Google'ın sunucularına gider. Bu, bizim başlattığımız bir aktarım değildir, cihazının işletim sistemi ayarına bağlıdır. Yine de <em>"verin cihazından çıkmaz"</em> cümlesinin <strong>senin başlatmadığın tek istisnası</strong> budur (diğer yol, kendi yedeğini almandır).</p>
 <h3>2.4 Uygulamanın kullandığı altyapının kendi tuttukları</h3>
 <p>Bu kayıtların çoğunu biz yapmıyoruz, kullandığımız bulut altyapısı yapıyor. Son iki satırı ise sunucumuz kendisi yapıyor. Veri sorumlusu biz olduğumuzdan, hepsini listeliyoruz:</p>
 <table>
@@ -375,7 +375,7 @@
 <p>Ölçümü bizim adımıza bir hizmet sağlayıcı yapar: <strong>PostHog, Inc.</strong> (San Francisco, Amerika Birleşik Devletleri). Bu sağlayıcı bizim <strong>veri işleyenimizdir</strong>: veriyi yalnızca bizim talimatımızla işler, kendi amaçları için kullanamaz. Aktarılan veri 5. bölümdeki tabloda yer alır. Sağlayıcıyla aramızda bir veri işleme sözleşmesi (DPA) yürürlüktedir.</p>
 <p>Ölçüm verisi yurt dışında işlenir. Veri sağlayıcının Frankfurt (Almanya) bölgesindeki altyapısında <strong>depolanır</strong>, ancak sağlayıcı veriyi hizmeti sunabilmek için <strong>Amerika Birleşik Devletleri dahil olmak üzere Avrupa dışındaki ülkelerden de işler</strong>. Bunu sözleşmede açıkça kabul ettik. Bunun hukuki dayanağı <strong>açık rızandır</strong> (KVKK m.9) ve bu rızayı rıza ekranında <strong>kullanım ölçümüne ait ayrı bir madde</strong> ile isteriz. Bu, hesap verilerinin yurt dışında işlenmesi için verdiğin rızadan <strong>ayrı</strong> bir rızadır ve ayrı kaydedilir: ölçüm rızasını vermemen veya sonradan geri alman hesabını ve diğer rızalarını etkilemez.</p>
 <p>Ölçüm kayıtları sınırlı bir süre saklanır ve ardından silinir. Süreyi kullandığımız sağlayıcının saklama politikası belirler. Rızanı geri aldığında ölçüm <strong>anında durur</strong> ve yeni kayıt gönderilmez. Sağlayıcı ayrıca kayıtların silinmesi için bir yol sunar, ancak bu silme işlemi için bir süre taahhüdü vermemektedir.</p>
-<p>Ölçümü istediğin an kapatabilirsin: <strong>Profil → Gizlilik ve veri → Rıza tercihleri → Kullanım istatistikleri</strong>. Kapatmak anında etkilidir, uygulamayı yeniden başlatman gerekmez. Kapattığında ölçüm kimliğin de silinir. Sağlık verisi işleme rızanı geri alırsan ölçüm de birlikte kapanır (11. bölüm).</p>
+<p>Ölçümü istediğin an kapatabilirsin: <strong>Hesap → Gizlilik ve veri → Rıza tercihleri → Kullanım istatistikleri</strong>. Kapatmak anında etkilidir, uygulamayı yeniden başlatman gerekmez. Kapattığında ölçüm kimliğin de silinir. Sağlık verisi işleme rızanı geri alırsan ölçüm de birlikte kapanır (11. bölüm).</p>
 <h2>6. Yedekleme ve verilerini dışa aktarma</h2>
 <p>Takip kayıtların (semptom, döngü, ilaçlar, uyku…) yalnızca cihazında olduğu için, telefonunu kaybetme riskine karşı Uygulama sana kendi yedeğini alma yolunu sunar.</p>
 <p><strong>Yedeği sen oluşturursun:</strong></p>
@@ -461,7 +461,7 @@
 <p>Başvurunu, hesabına kayıtlı e-posta adresinden destek@lumiaapp.net adresine e-postayla veya Çukurambar mah. Zeki Ergezen cad. 2/4, Çankaya/Ankara adresine yazılı olarak yapabilirsin. Başvurun en geç 30 gün içinde sonuçlandırılır.</p>
 <p>Uygulama içinden ayrıca:</p>
 <ul>
-<li><strong>Rıza tercihleri</strong> ekranından (<strong>Profil → Gizlilik ve veri → Rıza tercihleri</strong>) sağlık verisi işlemeye verdiğin açık rızayı <strong>görebilir</strong> (ne için, hangi metin sürümüyle, ne zaman verdin) ve <strong>geri alabilirsin</strong>, yazılı başvuru göndermene gerek yok. Geri aldığında ne olacağını <strong>11. bölüm</strong> anlatır,</li>
+<li><strong>Rıza tercihleri</strong> ekranından (<strong>Hesap → Gizlilik ve veri → Rıza tercihleri</strong>) sağlık verisi işlemeye verdiğin açık rızayı <strong>görebilir</strong> (ne için, hangi metin sürümüyle, ne zaman verdin) ve <strong>geri alabilirsin</strong>, yazılı başvuru göndermene gerek yok. Geri aldığında ne olacağını <strong>11. bölüm</strong> anlatır,</li>
 <li><strong>Yedekleme</strong> ekranından kayıtlarının şifreli bir kopyasını <strong>oluşturabilir ve indirebilirsin</strong> (6. bölüm),</li>
 <li><strong>Hesabı sil</strong> ile hem sunucudaki hesabını hem cihazındaki kayıtlarını kalıcı olarak silebilirsin (8. bölüm),</li>
 <li><strong>"Değerlendirmelerim"</strong> listesinden doktor değerlendirmelerini <strong>görebilir, güncelleyebilir ve tek tek silebilirsin</strong>. Yani m.11'in erişme, düzeltme ve silme hakları bu veri için <strong>uygulama içinden</strong> karşılanır (başvuru yazmana gerek yok),</li>
