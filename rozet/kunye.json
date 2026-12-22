@@ -18,5 +18,43 @@
       "sha256": "a26fc5b38380272c92e9019a2eb8b45542a66814b3e2b203772db8904b9fb99f",
       "bayt": 10804
     }
+  },
+  "play_kaynak": "Google Play rozetleri (play.google.com/intl/en_us/badges/static/images/badges/)",
+  "play_yonerge": "https://partnermarketinghub.withgoogle.com/brands/google-play/google-play/lockups-icons-badges/",
+  "play_indirildi": "2026-12-22",
+  "play_notlar": "Dosyalar Google'in adresinden OLDUGU GIBI indirildi, tek bayt degistirilmedi (Google: 'Don't remove or rearrange badge elements, or otherwise adjust the badge in any way'). Yonergeden okunan olculer: dijitalde en az 28 px boy, cevrede en az rozet boyunun dortte biri bos alan, baska magaza rozetleriyle birlikteyken ayni boyda ya da daha buyuk. Ayni adin .svg bicimi 22 Ara 2026'da 404 veriyordu. 'tuval' dosyanin piksel olcusu [en, boy]; 'govde' rozetin GORUNEN kutusu [x, y, en, boy] (alfa > 8 piksellerin kutusu, PIL ile olculdu). Iki dosyanin saydam payi FARKLI: gosterim olcegi govde boyundan turetilir (site.ts -> playRozetleri), pay CSS ile kirpilir, dosya degismez. Kapi: tool/site_yayinla.dart -> _rozetKapisi (AC-WEB-54).",
+  "play_rozetleri": {
+    "google-play-tr.png": {
+      "dil": "tr",
+      "kaynak_url": "https://play.google.com/intl/en_us/badges/static/images/badges/tr_badge_web_generic.png",
+      "sha256": "78156c4b77c5e4b0c5ccb35cb8e542a6184aa7e7770a31ef06ba70415b410550",
+      "bayt": 15773,
+      "tuval": [
+        646,
+        250
+      ],
+      "govde": [
+        0,
+        29,
+        646,
+        192
+      ]
+    },
+    "google-play-en.png": {
+      "dil": "en",
+      "kaynak_url": "https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png",
+      "sha256": "f72611e2df8e88204009fd896d05d5e8e83c77009c63943bbffa169559934849",
+      "bayt": 4904,
+      "tuval": [
+        646,
+        250
+      ],
+      "govde": [
+        41,
+        41,
+        564,
+        168
+      ]
+    }
   }
 }
